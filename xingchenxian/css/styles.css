@@ -1,0 +1,117 @@
+
+html,body{
+  animation:fadeIn 2s ease;
+  font-family:Helvetica,Arial,sans-serif;
+  height:100%;background:#000;margin:0;
+  background-color: black;
+}
+
+#wrapper{
+  max-width:1000px;
+min-height:100%;
+  margin:0 auto;
+  padding-left:40px;
+  }
+
+
+h1{
+  color:#FDE9B8;
+  font-size:64px;
+  text-align:center;
+}
+
+.end{
+	font-family:Helvetica, Arial, sans-serif;
+	font-size:16px;
+	color:#660099;
+}
+
+.video-box, img{
+  width:800px;
+  height:450px;
+  border:20px solid #000;
+  position:relative;
+  margin:10px 0 0 0;
+}
+
+.video-box video, img{
+  position:absolute;
+  top:6px;
+  left:8px;
+  width:calc(100% - 16px);
+  height:calc(100% - 16px);
+	object-fit: contain;
+}
+
+.three{
+  width:800px;
+  margin:20px 0 0 0;
+  box-sizing:border-box;
+  border-radius:12px;
+  background:#fff;
+  border:2px solid #e0e0e0;
+  padding:8px 12px;
+  font-size:18px;
+  display:block;
+  font-family:cursive;
+  text-align:center;
+  text-shadow:-1px 0 0 #0ff,1px 0 0 #f0f;
+  animation:mini-shake 0.2s infinite linear;
+}
+
+
+.link{
+  width:800px;
+  margin:20px 0 0 0;
+  box-sizing:border-box;
+  border-radius:12px;
+  background:#fff;
+  border:2px solid #e0e0e0;
+  padding:8px 12px;font-size:18px;
+  display:block;
+  font-family:"Gill Sans",sans-serif;
+  color:darkblue;
+  text-align:center;
+  text-decoration:none;
+  cursor:pointer;
+}
+
+.spk{
+  width:800px;
+  margin:20px 0 0 0;
+  box-sizing:border-box;
+  border-radius:12px;
+  background:#fff;
+  border:2px solid #e0e0e0;
+  padding:8px 12px;font-size:18px;
+  display:block;
+  font-family:"Gill Sans",sans-serif;
+  color:black;
+  text-align:center;text-decoration:none;
+  cursor:pointer;
+}
+@keyframes mini-shake{
+  25%{transform:translate(-.2px,0)}
+  75%{transform:translate(.2px,0)}
+}
+
+.patience{
+    font-family:Helvetica, Arial, sans-serif;
+    font-size:40px;
+    text-align:justify;
+    text-shadow:
+        -1px 0 0 #0ff,
+        1px 0 0 #f0f;
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%, -50%) translateX(var(--dx, 0px));
+    animation: mini-shake 0.2s infinite linear;
+}
+
+@keyframes mini-shake{
+  25%{ --dx:-0.2px; }
+  75%{ --dx: 0.2px; }
+}
+
+

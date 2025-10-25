@@ -1,0 +1,68 @@
+ <!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>page11 </title>
+    //from ars225
+    <style>
+        body{margin:0;overflow:hidden;background:#000;color:#fff;font-family:Arial;}
+    </style>
+</head>
+<body>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.7.0/p5.min.js"></script>
+<script>
+let sentences = [
+    "所以基本上，我们的 micro-character 微缩人",
+    "比如按 ten percent 十分之一比例 缩小，",
+    "然后和真人早餐的 live-action plate 合成",
+    "这意味着我们必须提前拍好 background，",
+    "确保后期 retiming 重定时 时不会出现动作卡顿，",
+    "否则 overlay 上去的效果会显得极其不自然",
+    "而且，不只是桌子场景，我们还打算设计一个爬树的 sequence",
+    "一个只有 one-tenth scale 的小人",
+    "尝试去 climb 一棵树",
+    "exaggerated motion，",
+    "才能让 audience 感受到 scale difference"
+];
+
+let placed = [];
+let idx = 0;
+
+function setup() {
+    createCanvas(windowWidth, windowHeight);
+    textAlign(CENTER, CENTER);
+}
+
+function draw() {
+    background(0);
+    fill(255);
+    textSize(30);
+    text("WHAT IS MEANING", width / 2, height / 2);
+
+    textSize(12);
+    for (let item of placed) {
+        text(item.txt, item.x, item.y);
+    }
+}
+
+function mousePressed() {
+    if (idx >= sentences.length) return;
+
+    let txt = sentences[idx];
+    let x, y, tries = 0;
+    do {
+        x = random(80, width - 80);
+        y = random(80, height - 80);
+        tries++;
+    } while (tries < 200 && dist(x, y, width / 2, height / 2) < 120);
+
+    placed.push({txt: txt, x: x, y: y});
+    idx++;
+
+    if (idx >= sentences.length) {
+        window.location.href = 'page7.html';
+    }
+}
+</script>
+</body>
+</html>

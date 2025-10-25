@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<title>page13</title>
+<style>
+html,body{
+	height:100%;
+	margin:0;background:
+	linear-gradient(90deg,#833AB4,#D42750,#FD1D1D,#FCB045)
+}
+
+body{
+	display:flex;
+	justify-content:center;
+	align-items:center;
+	flex-direction:column
+}
+		
+button{
+	width:200px;
+	margin:8px;
+	padding:10px;
+	border:none;
+	border-radius:6px;
+	font-size:16px;
+	cursor:pointer
+}
+
+</style>
+</head>
+<//https://www.bilibili.com/video/BV1BT4y1W7Aw/?vd_source=1498b3c44306a313b391a43d9cb68624 >
+<body>
+  <p class="box">
+    “This quality helps you stay calm when things take longer than expected.”<br>
+    “It is the opposite of being restless or giving up too quickly.”<br>
+    “When they ask the same question again and again, show this quality—after all, you were the same when you were young.”<br>
+    “If people could show more of this quality to non-native speakers, the world would be kinder and more beautiful.”<br>
+    <br>
+  </p>
+
+  <input id="w" autocomplete="off">
+  <button onclick="go()">OK</button>
+
+  <script>
+    function go() {
+      const inp = document.getElementById('w');
+      if (inp.value.trim().toLowerCase() === 'patience') {
+        location.href = 'end3.html';
+      } else {
+        inp.value = 'patience';
+        inp.select();
+      }
+    }
+  </script>
+</body>
+</html>
